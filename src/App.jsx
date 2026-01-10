@@ -6,6 +6,7 @@ import Dashboard from './components/Dashboard'
 import EnvelopeDraw from './components/EnvelopeDraw'
 import SpinWheel from './components/SpinWheel'
 import Admin from './components/Admin'
+import Logs from './components/Logs'
 
 function App() {
   const { user, loading } = useAuth()
@@ -42,6 +43,10 @@ function App() {
         <Route 
           path="/admin" 
           element={user && user.role === 'admin' ? <Admin /> : <Navigate to="/" />} 
+        />
+        <Route 
+          path="/logs" 
+          element={user ? <Logs /> : <Navigate to="/" />} 
         />
       </Routes>
     </div>

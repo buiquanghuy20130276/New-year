@@ -24,11 +24,16 @@ export function AuthProvider({ children }) {
       if (user) {
         // Get additional user data from Firestore
         const userDoc = await getDoc(doc(db, 'users', user.uid))
-        setUser({
+        const userData = userDoc.data() || {}
+        const userObject = {
           uid: user.uid,
           email: user.email,
-          ...userDoc.data()
-        })
+          ...userData
+        }
+        console.log('AuthContext - User data from Firestore:', userData)
+        console.log('AuthContext - User object:', userObject)
+        console.log('AuthContext - User role:', userObject.role)
+        setUser(userObject)
       } else {
         setUser(null)
       }
