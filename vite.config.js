@@ -2,6 +2,6 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  base: "/new-year-2026/",
+  base: "/happy-new-years/",
   plugins: [react()],
 });
