@@ -1,8 +1,8 @@
 {
-  "name": "new-year-fortune-react",
+  "name": "happy-new-year-quang-huy",
   "version": "1.0.0",
   "type": "module",
-  "description": "New Year Fortune - Draw Envelope & Spin with React.js and Firebase",
+  "description": "Happy New Year - Quang Huy",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

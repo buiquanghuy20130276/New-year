@@ -44,8 +44,8 @@ function Login() {
   return (
     <div className="container">
       <div className="card">
-        <h1 className="title">🎊 New Year Fortune 2025 🎊</h1>
-        <p className="subtitle">Draw envelopes and spin for your fortune!</p>
+        <h1 className="title">🎊 Happy New Year 2026 🎊</h1>
+        <p className="subtitle">Draw envelopes and spin for your happiness!</p>
         
         {/* Tabs */}
         <div className="login-tabs" style={{ display: 'flex', gap: '10px', marginBottom: '20px', borderBottom: '2px solid #e9ecef' }}>
