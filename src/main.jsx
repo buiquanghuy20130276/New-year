@@ -7,7 +7,7 @@ import './style.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter basename="/happy-new-years">
+    <BrowserRouter>
       <AuthProvider>
         <App />
       </AuthProvider>
